@@ -1,0 +1,21 @@
+{% extends 'livres/layout.html' %}
+
+{% block title %}{{ titre }}{% endblock %}
+
+{% block content %}
+
+<h1 class="mb-4">{{ titre }}</h1>
+
+<form method="POST" class="card p-4 shadow-sm">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="btn btn-primary">
+        Enregistrer
+    </button>
+
+</form>
+
+{% endblock %}

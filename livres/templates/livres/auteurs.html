@@ -1,0 +1,21 @@
+{% extends 'livres/layout.html' %}
+
+{% block title %}Liste des auteurs{% endblock %}
+
+{% block content %}
+
+<h1>Liste des auteurs</h1>
+
+{% if auteurs %}
+<ul class="list-group">
+    {% for auteur in auteurs %}
+    <li class="list-group-item">
+        {{ auteur }}
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Aucun auteur n'est enregistré.</p>
+{% endif %}
+
+{% endblock %}
